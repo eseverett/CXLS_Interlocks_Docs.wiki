@@ -1,4 +1,5 @@
 Welcome to the CXLS_Interlocks_Docs wiki!
+-----------------------------------------
 
 Below is the initial outline created before starting the development of the docs.
 
